@@ -3,11 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Billpothi - Privacy Policy</title>
+<title>BillCrate - Privacy Policy</title>
 <style>
   :root { --ink:#0E3B2E; --text:#1B2A24; --muted:#5F7168; --line:#E3D9C8; --paper:#FBF7F0; --gold:#E9A13B; }
   * { box-sizing:border-box; }
-  body { margin:0; background:var(--paper); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; line-height:1.62; }
+  body { margin:0; background:var(--paper); color:var(--text);
+         font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; line-height:1.62; }
   .wrap { max-width:760px; margin:0 auto; padding:40px 22px 70px; }
   header { border-bottom:3px solid var(--gold); padding-bottom:18px; margin-bottom:26px; }
   h1 { font-size:30px; margin:0 0 6px; color:var(--ink); letter-spacing:-0.2px; }
@@ -22,80 +23,97 @@
 </head>
 <body>
 <div class="wrap">
-  <header>
-    <h1>Billpothi - Privacy Policy</h1>
-    <div class="sub">App: Billpothi: GST Invoice Maker (package in.billpothi.app) &middot; Last updated 27 December 2026</div>
-  </header>
 
-  <p>Billpothi is a billing app for small shops. It is built to work on your phone alone, with no account and no server of ours. This page says exactly what the app keeps, where it keeps it, and what leaves the phone.</p>
+<header>
+  <h1>BillCrate - Privacy Policy</h1>
+  <div class="sub">App: BillCrate: Invoice Maker (package app.billcrate.android) &middot; Last updated 28 December 2026</div>
+</header>
 
-  <div class="card">
-    <strong>The short version</strong>
-    <ul>
-      <li>Your bills, customers, items and payments are stored only on your phone.</li>
-      <li>There is no sign-in, no cloud sync and no Billpothi server that receives your data.</li>
-      <li>A bill leaves the phone only when you choose to share it as a PDF or print it.</li>
-      <li>The app shows ads through Google AdMob. That is the only part that uses the internet.</li>
-    </ul>
-  </div>
+<p>BillCrate is a billing app for small shops, freelancers and service businesses. It is built to work
+on your phone alone, with no account and no server of ours. This page says exactly what the app keeps,
+where it keeps it, and what leaves the phone.</p>
 
-  <h2>What the app stores, and where</h2>
-  <p>Everything you enter is written to the app's private storage on your device:</p>
-  <ul>
-    <li>Business details you type in settings: shop name, phone, address, GSTIN, state, UPI ID, bill prefix and terms.</li>
-    <li>Customer records: name, phone, address, GSTIN and state.</li>
-    <li>Items you save: name, unit, price, GST rate and HSN.</li>
-    <li>Bills and payments: items, quantities, rates, tax, discount, totals, amounts received and dates.</li>
-  </ul>
-  <p>This data is not uploaded to us or to any server of ours. Other apps on the phone cannot read it. If you uninstall Billpothi, the app's storage is deleted with it. Use <em>Export all bills</em> in settings to keep a CSV copy first.</p>
-  <p>One exception, and it is Android's, not ours: if backup is turned on for your phone, Android may copy the app's data to your own Google account and restore it if you reinstall Billpothi on another phone. You can turn that off in Android's backup settings.</p>
+<h2>The short version</h2>
+<div class="card">
+  <p style="margin:0">Your bills, customers, items, payments and your shop details are stored only on your
+  phone. There is no sign-in, no cloud sync and no BillCrate server that receives your data. A bill
+  leaves the phone only when you choose to share it as a PDF, send it as a picture, or print it.
+  The app shows ads through Google AdMob and sells an optional premium plan through Google Play.
+  Those two are the only parts that use the internet.</p>
+</div>
 
-  <h2>Sharing and printing</h2>
-  <p>When you tap Share, WhatsApp or Print, the app builds a PDF on the phone and hands it to the app you picked (WhatsApp, your print service, a file manager and so on). What that app does with the file is governed by its own privacy policy. Billpothi itself does not send the PDF to us or to any server.</p>
+<h2>What the app stores, and where</h2>
+<p>Everything you enter is written to the app's private storage on your device:</p>
+<ul>
+  <li><strong>Shop details</strong> you type in Business settings: shop name, phone, address, GSTIN or
+      tax number, state, bill number prefix, terms, and the two tax line names.</li>
+  <li><strong>How customers pay</strong>, if you fill it in: bank name, account number, IFSC or sort
+      code or routing number, and your UPI ID. These are used only to print a payment block and a
+      pay QR on your own bills. They are never sent anywhere by the app.</li>
+  <li><strong>Your stamp and signature pictures</strong>, if you add them: the app reads the picture you
+      pick from your gallery, trims it, makes the paper behind it transparent, and saves the result in
+      the app's private storage so it prints on your bills. The original picture is not copied anywhere
+      else and is never uploaded.</li>
+  <li><strong>Bills</strong>: customers, items, bills, line items and payments, with the amounts, dates
+      and tax you entered.</li>
+</ul>
 
-  <h2>Permissions the app uses</h2>
-  <ul>
-    <li><strong>Internet and network state</strong> &ndash; used only to request ads.</li>
-    <li><strong>Advertising ID</strong> &ndash; used by Google AdMob to serve and measure ads.</li>
-  </ul>
-  <p>Billpothi does not ask for contacts, camera, storage, SMS, location or phone permissions.</p>
+<h2>The pay QR on a bill</h2>
+<p>When you have a UPI ID saved, the app draws a payment QR into the bill itself. The QR contains your
+own UPI ID, your shop name, the bill amount and the bill number, in the standard UPI payment link
+format. It is generated on the phone with no network call, and it is part of the bill file you choose to
+share or print. Nothing about it is sent to us.</p>
 
-  <h2>Advertising</h2>
-  <p>Billpothi shows ads through Google AdMob. Google may use your device's advertising ID and approximate information such as your IP address to serve and measure ads, as described in Google's own policies.</p>
-  <ul>
-    <li>How Google uses information from apps that use its services: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">https://policies.google.com/technologies/partner-sites</a></li>
-    <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a></li>
-  </ul>
-  <p>If you are in the European Economic Area, the United Kingdom or Switzerland, the app shows a Google-certified consent form before any ad is requested, and no ad request is made until you have answered it. You can change your choice at any time from <em>Ad privacy options</em> in the app's settings.</p>
+<h2>What leaves the phone, and when</h2>
+<ul>
+  <li><strong>Bills you share.</strong> A bill leaves the app only when you tap Share PDF, WhatsApp,
+      Send as a picture or Print. What you share goes to the app you picked, under your control.</li>
+  <li><strong>Ads.</strong> The free version shows ads through Google AdMob, which needs the internet.
+      Google may use a device advertising identifier and technical information about the device to
+      choose and measure ads. See Google's own policy at
+      <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.
+      Where the law requires it, the app asks for your consent first through Google's consent form, and
+      Settings has an "Ad privacy options" row to change that choice.</li>
+  <li><strong>Premium purchases.</strong> If you buy premium, the purchase is handled entirely by Google
+      Play Billing. We never see your card or payment details. The app only asks Google Play whether the
+      purchase is active, and stores that yes or no on your phone.</li>
+</ul>
 
-  <h2>What the app does not do</h2>
-  <ul>
-    <li>No account, login, email or phone verification.</li>
-    <li>No analytics or crash-reporting SDK of ours, and no third-party tracker beyond the ads SDK described above.</li>
-    <li>No sale or sharing of your business data with anyone.</li>
-    <li>No access to your contacts, messages, photos or location.</li>
-  </ul>
+<h2>What the app does not do</h2>
+<ul>
+  <li>No account, no sign-in, no profile on a server.</li>
+  <li>No analytics or crash-reporting SDK of ours.</li>
+  <li>No access to your contacts, location, camera or microphone.</li>
+  <li>No selling or sharing of your bills, customers or payment details with anyone.</li>
+</ul>
 
-  <h2>Children</h2>
-  <p>Billpothi is a business tool intended for adults running a shop or small business. It is not directed at children under 13, and we do not knowingly collect information from children.</p>
+<h2>Backups</h2>
+<p>Android's own backup may copy the app's data to your Google account and restore it when you reinstall.
+That is Android's feature, controlled by your phone's backup setting. If you would rather not have it,
+turn off backup for this app in Android settings.</p>
 
-  <h2>Your choices</h2>
-  <ul>
-    <li>Delete any bill or item inside the app at any time. Customers can be edited, and their bills deleted one by one.</li>
-    <li>Uninstall the app to remove all of its stored data from the phone.</li>
-    <li>Change or withdraw your ad consent from the app's settings.</li>
-    <li>Reset or delete your advertising ID in Android settings.</li>
-  </ul>
+<h2>Deleting your data</h2>
+<p>All of it is on your phone. Delete individual bills, items or customers inside the app, use
+Settings &rarr; Export all bills to keep a copy first, or clear the app's storage in Android settings, or
+uninstall the app. Uninstalling removes the app's data from the phone; a backup copy may still exist in
+your Google account until it is replaced or removed there.</p>
 
-  <h2>Changes to this policy</h2>
-  <p>If the app's data handling changes, this page is updated before the change ships, and the date at the top changes with it.</p>
+<h2>Children</h2>
+<p>BillCrate is a business tool and is not directed at children under 13.</p>
 
-  <h2>Contact</h2>
-  <p>Questions about this policy or the app: <a href="mailto:sachinsawantk4@gmail.com">sachinsawantk4@gmail.com</a></p>
+<h2>Changes</h2>
+<p>If this policy changes, the date at the top of this page changes with it, and the new version applies
+from that date.</p>
 
-  <footer>
-    Billpothi is published by Sachin Sawant, Pune, Maharashtra, India.
-  </footer>
+<h2>Contact</h2>
+<p>Questions about this policy or about the app's data:
+<a href="mailto:sachinsawantk4@gmail.com">sachinsawantk4@gmail.com</a>.</p>
+
+<footer>
+  BillCrate: Invoice Maker &middot; package app.billcrate.android &middot; this page is the app's privacy policy
+  and is linked from the app's About and Settings screens.
+</footer>
+
 </div>
 </body>
 </html>
