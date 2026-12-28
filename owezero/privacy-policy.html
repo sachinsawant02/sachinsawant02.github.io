@@ -1,51 +1,67 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8">
+<html lang="en">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OweZero - Privacy Policy</title>
 <style>
 body{margin:0;background:#0B0F14;color:#EEF2EA;font:16px/1.6 -apple-system,Roboto,Helvetica,Arial,sans-serif}
 main{max-width:760px;margin:0 auto;padding:40px 22px 80px}
-h1{font-size:30px;margin:0 0 6px}h2{font-size:19px;margin:34px 0 8px;color:#C9F75A}
-p,li{color:#D7DEE6}small{color:#93A0AE}
+h1{font-size:30px;margin:0 0 6px}
+h2{font-size:19px;margin:34px 0 8px;color:#C9F75A}
+p,li{color:#D7DEE6}
+small{color:#93A0AE}
 a{color:#7FB4FF}
-</style></head><body><main>
+</style>
+</head>
+<body>
+<main>
 <h1>OweZero privacy policy</h1>
-<small>Last updated: 26 December 2026</small>
-
+<small>Last updated: 28 December 2026</small>
 <p>OweZero is a group expense splitter for Android, published by Sachin Sawant. This page explains exactly what the app does with your information.</p>
 
-<h2>What you enter stays on your phone</h2>
-<p>Group names, people's names, expenses, amounts, currencies, exchange rates, notes, dates and settlements are stored in the app's private storage on your device. They are not uploaded to us, and we cannot see them. OweZero has no user accounts and no cloud ledger.</p>
+<h2>Your account</h2>
+<p>You create an account with an email address and password, or with your Google account. Sign-in is handled by Firebase Authentication (a Google service). The app stores your name and email address, and anything you choose to add to your profile: an optional phone number and your payment handles (for example a UPI ID).</p>
 
-<h2>No account, no contacts, no location</h2>
-<p>You do not create an account. The app does not ask for your email, phone number or contacts, does not read your SMS or call logs, does not use the camera or microphone, and does not access your location.</p>
+<h2>Group data is stored online</h2>
+<p>So that everyone in a group sees the same ledger, group data is stored in Firebase Realtime Database, hosted by Google Cloud in the United States. That data is: the group name, currency and invite code; the name, email and role of each member; the expenses, amounts, splits, notes and dates; and the settlements marked by members. It is linked to your account ID.</p>
+<p>The database rules only let a member of a group read that group. Nobody outside the group can read it, and nothing is public.</p>
 
-<h2>Sharing is always your action</h2>
-<p>A settle-up message, a group code or a CSV export leaves the app only when you tap share or export, and it goes through the app you choose (a chat app, email, or the file picker). What you share is then handled by that app under its own privacy policy. OweZero does not send anything on its own.</p>
+<h2>What stays on your phone</h2>
+<p>A copy of the groups you belong to is cached in the app's private storage so the app opens quickly. Deleting a group, or signing out, clears it.</p>
+
+<h2>Camera</h2>
+<p>The camera is used only when you tap scan to read a group's QR invite code. No photo or video is saved, uploaded or shared.</p>
+
+<h2>No contacts, no location</h2>
+<p>The app does not read your contacts, SMS, call logs or location. People are added to a group by name or by joining with an invite code.</p>
 
 <h2>Advertising</h2>
-<p>OweZero is free and shows ads through Google AdMob. To serve them, the Google Mobile Ads SDK may collect and process information such as your device's advertising ID, IP address, general device information, and how you interact with ads. This data is handled by Google under its own policies.</p>
+<p>OweZero is free and shows ads through Google AdMob. To serve them, the Google Mobile Ads SDK may collect and process information such as your device's advertising ID, IP address, general device information and how you interact with ads. Google handles that data under its own policies.</p>
 <ul>
-<li>How Google uses information from apps that use its services: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></li>
-<li>Google privacy policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+<li>How Google uses information from apps that use its services: policies.google.com/technologies/partner-sites</li>
+<li>Google privacy policy: policies.google.com/privacy</li>
 </ul>
-<p>Users in the European Economic Area, the United Kingdom and Switzerland are shown a consent form before any personalised advertising, and can change that choice at any time from the app menu (Ad privacy options). You can reset or delete your advertising ID in Android Settings &gt; Google &gt; Ads.</p>
+<p>Users in the European Economic Area, the United Kingdom and Switzerland see a consent form before any personalised advertising and can change that choice later from the app menu (Ad privacy options). You can reset or delete your advertising ID in Android Settings &gt; Google &gt; Ads.</p>
 
-<h2>Permissions the app asks for</h2>
-<ul>
-<li><strong>Internet and network state</strong>: used only by the advertising SDK. Every feature of OweZero works offline.</li>
-<li><strong>Advertising ID</strong>: used by the advertising SDK as described above.</li>
-</ul>
+<h2>Notifications</h2>
+<p>The app can notify you on your own phone when someone marks a payment to you or confirms yours. These are local notifications; there is no notification server.</p>
+
+<h2>Sharing is your action</h2>
+<p>A settle-up message, a group code or a CSV export leaves the app only when you tap share or export, and it goes through the app you choose. What you share there is handled by that app under its own privacy policy.</p>
 
 <h2>Children</h2>
 <p>OweZero is intended for users aged 13 and over. It is not directed at children and we do not knowingly collect information from children.</p>
 
-<h2>Keeping and deleting your data</h2>
-<p>Your data lives on your device for as long as the app is installed. Deleting a group in the app removes it, and uninstalling OweZero removes all of its data. Because we never receive your data, there is nothing for us to delete on a server. Android's own backup can include the app's data if you have device backup turned on; that backup is controlled by your Google account, not by us.</p>
+<h2>Deleting your account and your data</h2>
+<p>You can delete your account inside the app: open the menu, then Profile, then Delete account. That removes your sign-in and the copy of the data on your phone. Step by step instructions are at sachinsawant02.github.io/owezero/delete-account.html</p>
+<p>Expenses you added to a shared group stay in that group for the other members, because they are part of a ledger those people still use. Groups where you are the only member can be deleted from the app before you delete your account. You can also ask us to delete your data by emailing sachinsawantk4@gmail.com.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, the new version will be published on this page with a new date.</p>
 
 <h2>Contact</h2>
-<p>Questions about privacy: <a href="mailto:sachinsawantk4@gmail.com">sachinsawantk4@gmail.com</a></p>
-</main></body></html>
+<p>Questions about privacy: sachinsawantk4@gmail.com</p>
+</main>
+</body>
+</html>
